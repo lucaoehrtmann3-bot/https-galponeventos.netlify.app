@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galpón Eventos - Don Torcuato</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      color: #ccc;
+      margin-top: .5rem;
+    }
+    section {
+      padding: 2rem 1rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-top: 1.5rem;
+    }
+    .servicio {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .servicio h3 {
+      margin-bottom: .5rem;
+      color: #222;
+    }
+    .mapa iframe {
+      width: 100%;
+      height: 350px;
+      border: 0;
+      border-radius: 10px;
+      margin-top: 1rem;
+    }
+    .contacto {
+      text-align: center;
+    }
+    .whatsapp {
+      display: inline-block;
+      margin-top: 1rem;
+      background-color: #25D366;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .whatsapp:hover {
+      background-color: #1ebd58;
+    }
+    footer {
+      background: #222;
+      color: #ccc;
+      text-align: center;
+      padding: 1rem;
+      font-size: .9rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Galpón Eventos</h1>
+    <p>Catamarca 3165, Don Torcuato - Buenos Aires</p>
+  </header>
+
+  <section>
+    <h2>Sobre Nosotros</h2>
+    <p>
+      En <strong>Galpón Eventos</strong> ofrecemos un espacio cómodo y tranquilo para festejar cumpleaños, reuniones, asados o eventos familiares. 
+      Contamos con música, parlantes, sector para bailar y un área con parrilla para disfrutar al máximo.
+    </p>
+  </section>
+
+  <section>
+    <h2>Servicios</h2>
+    <div class="servicios">
+      <div class="servicio">
+        <h3>Salón y Ambientación</h3>
+        <p>Amplio espacio techado con ambientación adaptable para distintos tipos de eventos.</p>
+      </div>
+      <div class="servicio">
+        <h3>Música y Sonido</h3>
+        <p>Parlantes y equipos de sonido para que puedas poner tu propia música o traer un DJ.</p>
+      </div>
+      <div class="servicio">
+        <h3>Área de Parrilla</h3>
+        <p>Espacio al aire libre para asados y comidas entre amigos o familiares.</p>
+      </div>
+      <div class="servicio">
+        <h3>Atención y Asistencia</h3>
+        <p>Personal disponible para ayudarte con la ambientación y organización del evento.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mapa">
+    <h2>Ubicación</h2>
+    <p>Nos encontramos en Catamarca 3165, Don Torcuato. Mirá el frente del galpón:</p>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!4v1730828129177!6m8!1m7!1sCAoSLEFGMVFpcE0yN3BMSnp6RV9pU3ZkZC1mN3ktQnR0M0l1bFhKQXpsSnRwb0tx!2m2!1d-34.475245!2d-58.636332!3f0!4f0!5f0.7820865974627469"
+      allowfullscreen=""
+      loading="lazy">
+    </iframe>
+  </section>
+
+  <section class="contacto">
+    <h2>Reservas</h2>
+    <p>Consultá disponibilidad y reservá tu fecha por WhatsApp:</p>
+    <a class="whatsapp" href="https://wa.me/5491150424731" target="_blank">Contactar por WhatsApp</a>
+  </section>
+
+  <footer>
+    &copy; 2025 Galpón Eventos - Don Torcuato | Todos los derechos reservados
+  </footer>
+</body>
+</html>
